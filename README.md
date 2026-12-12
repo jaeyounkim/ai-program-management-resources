@@ -17,6 +17,6 @@ How to use AI to automate program management work and raise productivity.
 5. [Learning (free PMI courses)](05-learning.md): Free PMI courses on generative AI and prompt engineering (2 links)
 6. [Evidence and limits](06-evidence-and-limits.md): 2026 surveys and studies, including limits (2 links)
 7. [Videos (YouTube)](07-videos.md): YouTube demos and webinars (10 links)
-8. [Token saving: pick the model and reasoning level per task](08-token-saving.md): Plan at xhigh, execute at low, A/B test cheaper models, batch mode at 50% off; Claude Code and Codex settings (19 links)
+8. [Token saving: pick the model and reasoning level per task](08-token-saving.md): Model and effort settings, A/B tests, batch processing, session handoffs, and cost per accepted deliverable.
 9. [Models for program management](09-models-for-program-management.md): Which models fit reports, summaries, meeting notes, subtitles, speaker ID, and local PDF reading; Claude, GPT/Codex, Gemini/agy, local models with release dates and RAM, Apple (69 links)
 10. [How tech companies use AI](10-how-tech-companies-use-ai.md): How 37 top tech companies (Google, Meta, OpenAI, Anthropic, Microsoft, NVIDIA, Uber, Stripe, Figma, and more, A to Z) use LLMs and agents internally, plus per-person token budgets with a chart (76 links)

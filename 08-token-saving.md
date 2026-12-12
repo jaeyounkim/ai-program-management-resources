@@ -105,4 +105,17 @@ All three vendors charge **half price** for batch requests. If a result is not n
 - [Jay Banlasan: Optimize batch AI processing for cost](http://jaybanlasan.com/systems/ai-models/optimize-batch-ai-processing-cost/): nightly AI summaries for 2,000 records went from $180 to $90 per month after switching to batch; run time stopped mattering because it runs overnight. · 📅 date not shown
 - [toksum.dev: Batch API, the 50% discount you're probably not using](https://toksum.dev/guide/batch-api-explained/): submit yesterday's conversations, tickets, or logs at midnight, collect at 4 AM, load summaries into the dashboard before work starts. · 📅 updated 5/27/26
 
+## 7. Keep working context small and measure cost per result
+
+Use one session per deliverable, such as a risk review or a release brief. When the deliverable changes, save a short handoff and open a fresh session. The next session can read that file and the relevant artifacts directly. [SkrrrrLabs, 4:02](https://www.youtube.com/watch?v=K0RxnE_kC3o&t=242s)
+
+> Write a handoff file with the goal, what changed, links or paths to the relevant files, what you tried that failed, verification results, and the next action. Include any constraint the next session needs to honor.
+
+- **Load procedures on demand.** Keep rules that apply to every task in `CLAUDE.md` or `AGENTS.md`. Put recurring task instructions in a skill and lengthy tool references in separate files. Point the agent to the heading or search term it needs. The creator reports reducing always-loaded instructions from about 30,000 to 15,000 characters. [SkrrrrLabs, 5:42](https://www.youtube.com/watch?v=K0RxnE_kC3o&t=342s)
+- **Limit logs, screenshots, and research output.** Pass the relevant error lines, document excerpt, or screenshot crop. For a large investigation, ask a separate session or subagent to return findings and source paths. Compare total usage across sessions when evaluating delegation. [SkrrrrLabs, 6:16](https://www.youtube.com/watch?v=K0RxnE_kC3o&t=376s)
+- **Route routine work by what it requires.** The creator began using Sonnet for routine work and reserving Opus for harder analysis and review. Use scripts for deterministic steps and approved dedicated tools for work such as transcription. [SkrrrrLabs, 5:08](https://www.youtube.com/watch?v=K0RxnE_kC3o&t=308s) · [SkrrrrLabs, 6:56](https://www.youtube.com/watch?v=K0RxnE_kC3o&t=416s)
+- **Measure comparable work.** Use [ccusage](https://github.com/ryoppippi/ccusage) to inspect local Claude Code usage, including cache reads and writes. Compare estimated cost per accepted deliverable across similar tasks and include retries. Track the provider's weekly allowance separately. In the creator's before-and-after comparison, average replies per session fell from over 160 to about 70, while the reported cache-read share moved from 56% to 52%. The figures came from one practitioner's workload and used API pricing estimates. [SkrrrrLabs, 7:27](https://www.youtube.com/watch?v=K0RxnE_kC3o&t=447s)
+
+Last updated December 12, 2026. [Source video and Korean auto-captions](https://www.youtube.com/watch?v=K0RxnE_kC3o)
+
 [Back to index](README.md)
